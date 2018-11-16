@@ -19,3 +19,4 @@ Esta forma de aprendizaje fomentara a que las escuelas cambien la forma de ense√
 * Ramirez Antonio Luis Angel
 * Hernandez Garcia David
 * Hipolito Martinez Oscar
+* Bautista Jim√©nez Alberto
