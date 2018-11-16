@@ -15,7 +15,7 @@ Al interactuar con la historia en  realidad virtual el aprendizaje  sera mas div
 
 Esta forma de aprendizaje fomentara a que las escuelas cambien la forma de enseñar.
 ## Integrantes
-Martinez Nuñez Marco Antonio
-Ramirez Antonio Luis Angel
-Hernandez Garcia David
-Hipolito Martinez Oscar
+* Martinez Nuñez Marco Antonio
+* Ramirez Antonio Luis Angel
+* Hernandez Garcia David
+* Hipolito Martinez Oscar
